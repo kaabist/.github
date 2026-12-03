@@ -1,0 +1,13 @@
+{
+  "books": {
+    "selector": "article.product_pod",
+    "many": true,
+    "min_items": 1,
+    "fields": {
+      "title": { "selector": "h3 a", "attr": "title" },
+      "price": { "selector": ".price_color", "type": "money", "locale": "en", "currency": "GBP" },
+      "in_stock": { "selector": ".instock.availability", "type": "boolean" },
+      "url": { "selector": "h3 a", "attr": "href", "type": "url" }
+    }
+  }
+}
